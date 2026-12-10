@@ -25,7 +25,7 @@
       <img src="https://img.shields.io/badge/16GB-EF6C32?style=for-the-badge"/>
       <br><br>
       <img src="https://img.shields.io/badge/OS-555555?style=for-the-badge"/>
-      <img src="https://img.shields.io/badge/MACOS_GOLDEN_GATE_27.3-555555?style=for-the-badge&logo=apple&logoColor=white"/>
+      <img src="https://img.shields.io/badge/MACOS_GOLDEN_GATE-555555?style=for-the-badge&logo=apple&logoColor=white"/>
     </td>
     <td width="50%" valign="top">
       <img src="https://img.shields.io/badge/DESKTOP-555555?style=for-the-badge"/>
