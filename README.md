@@ -10,7 +10,7 @@
 
 ---
 
-# 💻 개인 작업실
+# 💻 Workspace
 
 <table>
   <tr>
